@@ -1,0 +1,30 @@
+{
+  "backend": [
+    "Django (models, serializers, DRF APIs, migrations, admin)",
+    "Express.js (routing, middleware, REST APIs, error handling)",
+    "REST API design and resource modeling"
+  ],
+  "frontend": [
+    "React (components, hooks, Context API, state management)",
+    "Next.js (App Router, layouts, dynamic routes, auth basics)",
+    "Tailwind CSS (responsive UI and reusable component patterns)"
+  ],
+  "database": [
+    "PostgreSQL",
+    "SQLite",
+    "Django ORM",
+    "Prisma (schema design, relations, migrations, queries)"
+  ],
+  "tools": [
+    "Git and GitHub",
+    "Postman and Insomnia",
+    "npm and pnpm",
+    "VS Code"
+  ],
+  "architecture": [
+    "MVC and layered architecture",
+    "Client-server integration",
+    "Reusable modules and maintainable structure",
+    "Component-driven frontend systems"
+  ]
+}

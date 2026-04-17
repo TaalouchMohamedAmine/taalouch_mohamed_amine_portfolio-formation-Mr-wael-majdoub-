@@ -1,0 +1,146 @@
+[
+  {
+    "id": "phonestore",
+    "title": "PhoneStore",
+    "domain": "E-commerce",
+    "stack": ["React", "Express.js", "Prisma", "PostgreSQL", "Tailwind CSS"],
+    "features": [
+      "Product filters and searchable catalog",
+      "Cart logic with real-time totals",
+      "Modal product details",
+      "Responsive UI across mobile and desktop"
+    ],
+    "outcome": "Delivered a complete full-stack commerce flow with maintainable API and schema design.",
+    "notable": true
+  },
+  {
+    "id": "healthtrack-api",
+    "title": "HealthTrack API",
+    "domain": "Healthcare",
+    "stack": ["Django", "Django REST Framework", "PostgreSQL"],
+    "features": [
+      "Patient and appointment endpoints",
+      "Serializer-driven validation",
+      "Admin workflows for data management"
+    ],
+    "outcome": "Built a reliable healthcare API structure with clean model and serializer consistency.",
+    "notable": false
+  },
+  {
+    "id": "clinicflow-dashboard",
+    "title": "ClinicFlow Dashboard",
+    "domain": "Healthcare",
+    "stack": ["Next.js", "TypeScript", "Django API", "Tailwind CSS"],
+    "features": [
+      "Role-aware dashboard views",
+      "Appointment tracking interface",
+      "Protected route basics"
+    ],
+    "outcome": "Improved clinic visibility through a clear frontend dashboard connected to backend services.",
+    "notable": false
+  },
+  {
+    "id": "fitzone-membership",
+    "title": "FitZone Membership Platform",
+    "domain": "Gym/Fitness",
+    "stack": ["React", "Express.js", "PostgreSQL"],
+    "features": [
+      "Membership plan workflows",
+      "Profile and subscription management",
+      "REST endpoints for user lifecycle"
+    ],
+    "outcome": "Implemented stable gym membership operations with practical backend routing patterns.",
+    "notable": false
+  },
+  {
+    "id": "gymclass-scheduler",
+    "title": "GymClass Scheduler",
+    "domain": "Gym/Fitness",
+    "stack": ["Next.js", "Prisma", "PostgreSQL"],
+    "features": [
+      "Class scheduling with trainer availability",
+      "Booking constraints and conflict checks",
+      "Relation-aware schema design"
+    ],
+    "outcome": "Reduced booking conflicts through clear Prisma relations and migration discipline.",
+    "notable": false
+  },
+  {
+    "id": "skyroute-booking",
+    "title": "SkyRoute Booking",
+    "domain": "Travel/Airline",
+    "stack": ["React", "Express.js", "PostgreSQL"],
+    "features": [
+      "Flight search and booking forms",
+      "Pricing summaries",
+      "API error handling and validations"
+    ],
+    "outcome": "Delivered a practical booking experience with reliable backend request handling.",
+    "notable": false
+  },
+  {
+    "id": "hotelease-reservation",
+    "title": "HotelEase Reservation System",
+    "domain": "Hotel/Hospitality",
+    "stack": ["Django", "Django REST Framework", "SQLite", "PostgreSQL"],
+    "features": [
+      "Room availability and reservation CRUD",
+      "Seasonal pricing support",
+      "Admin controls"
+    ],
+    "outcome": "Created a maintainable hospitality backend with strong reservation logic.",
+    "notable": false
+  },
+  {
+    "id": "staymanager-admin",
+    "title": "StayManager Admin Panel",
+    "domain": "Hotel/Hospitality",
+    "stack": ["Next.js", "TypeScript", "Prisma", "Tailwind CSS"],
+    "features": [
+      "Reservation status dashboard",
+      "Occupancy overview",
+      "Operational status management"
+    ],
+    "outcome": "Enabled faster hotel operations through centralized and responsive admin views.",
+    "notable": false
+  },
+  {
+    "id": "shopsphere-api",
+    "title": "ShopSphere API",
+    "domain": "E-commerce",
+    "stack": ["Express.js", "Prisma", "PostgreSQL"],
+    "features": [
+      "Products, categories, and orders APIs",
+      "Middleware-based validation",
+      "Structured error handling"
+    ],
+    "outcome": "Produced a reusable REST foundation for multi-client e-commerce frontends.",
+    "notable": false
+  },
+  {
+    "id": "bistronow-ordering",
+    "title": "BistroNow Ordering App",
+    "domain": "Restaurant",
+    "stack": ["React", "Express.js", "PostgreSQL"],
+    "features": [
+      "Menu browsing and cart",
+      "Order submission flow",
+      "Mobile-first responsive interface"
+    ],
+    "outcome": "Delivered a practical restaurant ordering journey with clear API communication.",
+    "notable": false
+  },
+  {
+    "id": "menumaster-backoffice",
+    "title": "MenuMaster Backoffice",
+    "domain": "Restaurant",
+    "stack": ["Next.js", "Django API", "Tailwind CSS"],
+    "features": [
+      "Menu and category CRUD",
+      "Role-based access basics",
+      "Backoffice content operations"
+    ],
+    "outcome": "Simplified restaurant management workflows with an organized admin interface.",
+    "notable": false
+  }
+]
